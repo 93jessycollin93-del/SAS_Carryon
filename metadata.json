@@ -1,0 +1,6 @@
+{
+  "name": "Drive Explorer",
+  "description": "An application that connects to Google Drive to view your recent files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
